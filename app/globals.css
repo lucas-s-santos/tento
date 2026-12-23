@@ -1,26 +1,70 @@
+/*Nome	Noite	Dia
+fundo	#0B0F0C	#F5EFE3
+feltro	#12301F	#DCE6D8
+texto	#F3EAD7	#1C211D
+apagado	#9A9384	#6B675D
+ouro	#D4A443	#9C6B0E
+vermelho	#C2352B	#B42D23
+superficie	rgb(243 234 215 / 0.06)	rgb(28 33 29 / 0.05)
+linha	rgb(243 234 215 / 0.2)	rgb(28 33 29 / 0.14)
+linha-ouro	rgb(212 164 67 / 0.35)	rgb(156 107 14 / 0.35)
+vermelho-fundo	rgb(194 53 43 / 0.16)	rgb(180 45 35 / 0.1)
+sobre-ouro	#0B0F0C	#FFF8EC
+sobre-vermelho	#F3EAD7	#FFF8EC
+*/
+
 @import "tailwindcss";
 
+/* Tema escuro (Noite), o padrão */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --fundo: #0b0f0c;
+  --ouro: #d4a443;
+  --feltro: #12301f;
+  --texto: #f3ead7;
+  --apagado: #9a9384;
+  --vermelho: #c2352b;
+  --superficie: rgb(243 234 215 / 0.06);
+  --linha: rgb(243 234 215 / 0.2);
+  --linha-ouro: rgb(212 164 67 / 0.35);
+  --vermelho-fundo: rgb(194 53 43 / 0.16);
+  --sobre-ouro: #0b0f0c;
+  --sobre-vermelho: #f3ead7;
+
+  /* complete as outras 10 */
+}
+
+/* Tema claro (Dia): mesmos nomes, outros valores */
+[data-tema="dia"] {
+  --fundo: #f5efe3;
+  --ouro: #9c6b0e;
+  --feltro: #dce6d8;
+  --texto: #1c211d;
+  --apagado: #6b675d;
+  --vermelho: #b42d23;
+  --superficie: rgb(28 33 29 / 0.05);
+  --linha: rgb(28 33 29 / 0.14);
+  --linha-ouro: rgb(156 107 14 / 0.35);
+  --vermelho-fundo: rgb(180 45 35 / 0.1);
+  --sobre-ouro: #fff8ec;
+  --sobre-vermelho: #fff8ec;
+  /* complete as outras 10 */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-fundo: var(--fundo);
+  --color-ouro: var(--ouro);
+  --color-feltro: var(--feltro);
+  --color-texto: var(--texto);
+  --color-apagado: var(--apagado);
+  --color-vermelho: var(--vermelho);
+  --color-superficie: var(--superficie);
+  --color-linha: var(--linha);
+  --color-linha-ouro: var(--linha-ouro);
+  --color-vermelho-fundo: var(--vermelho-fundo);
+  --color-sobre-ouro: var(--sobre-ouro);
+  --color-sobre-vermelho: var(--sobre-vermelho);
+  /* uma linha por cor */
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --font-display: var(--font-fraunces);
+  --font-display--font-variation-settings: "SOFT" 100;
 }
